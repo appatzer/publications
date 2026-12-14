@@ -4,72 +4,108 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Patzer — Research Documents</title>
+  <title>Patzer — Preprints</title>
   <style>
+    :root {
+      --text-main: #18181b;
+      --text-muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #1d4ed8;
+      --accent-bg: #eff6ff;
+      --bg: #ffffff;
+    }
+    * {
+      box-sizing: border-box;
+    }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
-      line-height: 1.6;
-      color: #1a1a1a;
-      max-width: 680px;
-      margin: 4rem auto;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text-main);
+      max-width: 720px;
+      margin: 4.5rem auto;
       padding: 0 1.5rem;
-      background-color: #ffffff;
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
     }
     header {
-      border-bottom: 1px solid #e0e0e0;
-      padding-bottom: 1rem;
-      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.5rem;
     }
     h1 {
-      font-size: 1.75rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
       font-weight: 600;
-      margin: 0 0 0.25rem 0;
-      letter-spacing: -0.01em;
+      margin: 0 0 0.2rem 0;
+      letter-spacing: -0.02em;
     }
     .subtitle {
-      color: #555;
+      color: var(--text-muted);
       font-size: 0.95rem;
       margin: 0;
     }
     h2 {
-      font-size: 1.05rem;
+      font-size: 0.82rem;
       font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #444;
-      margin: 2rem 0 1rem 0;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin: 0 0 1.5rem 0;
     }
     .item {
-      margin-bottom: 1.75rem;
+      padding: 1.4rem 0;
+      border-top: 1px solid var(--border);
+    }
+    .item:first-of-type {
+      border-top: none;
+      padding-top: 0;
     }
     .title {
+      font-family: Georgia, "Times New Roman", serif;
       font-weight: 600;
-      font-size: 1.05rem;
-      margin: 0 0 0.2rem 0;
+      font-size: 1.15rem;
+      line-height: 1.4;
+      margin: 0 0 0.45rem 0;
     }
     .meta {
-      font-size: 0.9rem;
-      color: #555;
-      margin: 0 0 0.4rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin: 0 0 0.7rem 0;
+    }
+    .badge {
+      background-color: #f4f4f5;
+      color: #3f3f46;
+      padding: 0.12rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 500;
     }
     .desc {
       font-size: 0.95rem;
-      margin: 0 0 0.5rem 0;
-      color: #2c2c2c;
+      margin: 0 0 0.95rem 0;
+      color: #27272a;
     }
     a.pdf-link {
-      display: inline-block;
-      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.85rem;
       font-weight: 500;
-      color: #0b57d0;
+      color: var(--accent);
       text-decoration: none;
-      border: 1px solid #d0d7de;
-      padding: 0.2rem 0.65rem;
-      border-radius: 4px;
+      border: 1px solid #bfdbfe;
+      background-color: var(--accent-bg);
+      padding: 0.3rem 0.8rem;
+      border-radius: 6px;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
     a.pdf-link:hover {
-      background-color: #f6f8fa;
-      border-color: #0b57d0;
+      background-color: #dbeafe;
+      border-color: var(--accent);
     }
   </style>
 </head>
@@ -81,24 +117,32 @@
   </header>
 
   <main>
-    <h2>Preprints & Theses</h2>
+    <h2>Preprints</h2>
 
-    <div class="item">
+    <article class="item">
       <p class="title">Particle-balance limits on D–T fuel burn-up in magnetic-confinement plasmas</p>
-      <p class="meta">Preprint (2026) · Submitted to <em>Fusion Engineering and Design</em></p>
+      <div class="meta">
+        <span>2026</span>
+        <span class="badge">Preprint · Prepared for submission</span>
+      </div>
       <p class="desc">
-        One-dimensional analytical transport models for fuel burn-up and helium accumulation in magnetically confined fusion plasmas, deriving bounds on particle diffusivity for a prescribed burn-up fraction.
+        One-dimensional analytical transport models for D–T fuel burn-up in magnetically confined fusion plasmas, deriving upper bounds on effective outer-layer diffusivity for a prescribed burn-up fraction.
       </p>
-      <a class="pdf-link" href="burnup-preprint.pdf" target="_blank">PDF</a>
-    </div>
-    <div class="item">
-      <p class="title">On the Impact of Bose Statistics on Quantum-Mechanical Flocking</p>
-      <p class="meta">B.Sc. Thesis (2026) · Technische Universität Berlin</p>
+      <a class="pdf-link" href="burnup-preprint.pdf" target="_blank" rel="noopener">View PDF →</a>
+    </article>
+
+    <article class="item">
+      <p class="title">Nonequilibrium Bose selection in a one-dimensional active Ising model of ideal bosons</p>
+      <div class="meta">
+        <span>2026</span>
+        <span class="badge">Preprint · Manuscript in preparation</span>
+      </div>
       <p class="desc">
-        Analytical and numerical investigation of collective behaviour and nonequilibrium Bose selection in a driven-dissipative active Ising model, including extended mean-field equations with connected two-particle correlations.
+        Analytical and stochastic investigation of stationary asters in a driven-dissipative bosonic active Ising model, showing how Bose statistics induces macroscopic occupation of two neighbouring spin modes while remaining local modes saturate.
       </p>
-      <a class="pdf-link" href="bose-flocking-thesis.pdf" target="_blank">PDF</a>
-    </div>
+      <a class="pdf-link" href="bose-flocking-thesis.pdf" target="_blank" rel="noopener">View PDF →</a>
+    </article>
+
   </main>
 
 </body>
